@@ -23,6 +23,7 @@ public:
     explicit CoinGame(QWidget *parent = nullptr);
     //退出功能
     void exitTheGame(QPushButton *Button);
+    void startCoinGame(QPushButton *Button);
     void paintEvent(QPaintEvent *event) override;
 
     ~CoinGame() override;

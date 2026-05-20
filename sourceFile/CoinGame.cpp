@@ -13,6 +13,7 @@
 CoinGame::CoinGame(QWidget *parent) : QWidget(parent), ui(new Ui::CoinGame) {
     ui->setupUi(this);
     this->setWindowIcon(QIcon(":/cat.png"));
+
     QPainter painter;
 
     exitTheGame(ui->gameExit);
@@ -27,5 +28,11 @@ void CoinGame::exitTheGame(QPushButton *Button) {
 }
 void CoinGame::paintEvent(QPaintEvent *event) {
     QPainter painter(this);
+}
 
+void CoinGame::startCoinGame(QPushButton *Button) {
+    connect(Button,&QPushButton::clicked,this,[this]() {
+
+
+    });
 }
